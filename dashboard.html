@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMPRENDI - Mi Dashboard Comercial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .whatsapp-gradient {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 rounded-xl whatsapp-gradient flex items-center justify-center shadow-md shadow-emerald-200 overflow-hidden p-1.5">
+                    <img src="logo_emprendi.png" alt="Logo EMPRENDI" class="w-full h-full object-contain">
+                </div>
+                <span class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-slate-900 to-emerald-700 bg-clip-text text-transparent">EMPRENDI</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="index.html#beneficios" class="hover:text-emerald-600 transition-colors">Beneficios</a>
+                <a href="index.html#como-funciona" class="hover:text-emerald-600 transition-colors">¿Cómo funciona?</a>
+                <a href="index.html#segmentos" class="hover:text-emerald-600 transition-colors">Para quién es</a>
+                <a href="index.html#precios" class="hover:text-emerald-600 transition-colors">Planes</a>
+                <a href="dashboard.html" class="text-emerald-600 border-b-2 border-emerald-500 pb-1 font-semibold">Mi Dashboard</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <span class="text-xs font-semibold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full border border-emerald-100 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    MYPE Premium
+                </span>
+                <div class="w-9 h-9 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-700 border border-slate-300">
+                    G
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-28 pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+            <div>
+                <h1 class="text-2xl font-extrabold text-slate-900">¡Hola, Gerson! 👋</h1>
+                <p class="text-slate-500 text-sm mt-0.5">Aquí tienes el estado financiero de tu negocio sincronizado desde WhatsApp en tiempo real.</p>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-xs text-slate-400 font-medium">Última actualización por chat: Hace 5 minutos</span>
+                <button class="bg-slate-900 text-white text-xs font-bold px-4 py-2 rounded-xl hover:bg-slate-800 transition-colors">
+                    📥 Exportar Reporte (.xlsx)
+                </button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm space-y-2">
+                <div class="flex justify-between items-center text-slate-400">
+                    <span class="text-xs font-bold uppercase tracking-wider">Ingresos del Mes</span>
+                    <span class="text-xl">💰</span>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-slate-900">S/. 5,240</span>
+                    <span class="text-xs font-semibold text-emerald-600">↑ +14%</span>
+                </div>
+                <p class="text-[11px] text-slate-400">Mapeo diario automatizado</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm space-y-2">
+                <div class="flex justify-between items-center text-slate-400">
+                    <span class="text-xs font-bold uppercase tracking-wider">Gastos Registrados</span>
+                    <span class="text-xl">📉</span>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-slate-900">S/. 1,890</span>
+                    <span class="text-xs font-semibold text-rose-500">↑ +5%</span>
+                </div>
+                <p class="text-[11px] text-slate-400">Sin necesidad de hojas de cálculo</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm space-y-2">
+                <div class="flex justify-between items-center text-slate-400">
+                    <span class="text-xs font-bold uppercase tracking-wider">Balance Neto (Caja)</span>
+                    <span class="text-xl">⚖️</span>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-slate-900">S/. 3,350</span>
+                    <span class="text-xs font-semibold text-emerald-600">Sano</span>
+                </div>
+                <p class="text-[11px] text-slate-400">Actualizado en vivo</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-emerald-100 bg-gradient-to-br from-emerald-50/20 to-white shadow-sm space-y-2 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-emerald-500 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-bl-lg uppercase tracking-widest">
+                    Previsión IA
+                </div>
+                <div class="flex justify-between items-center text-slate-400">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">Previsión de Venta</span>
+                    <span class="text-xl">🔮</span>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-emerald-900">S/. 6,100</span>
+                </div>
+                <p class="text-[11px] text-emerald-700 font-medium">Proyección de flujo de caja para cierre</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <div class="lg:col-span-2 space-y-6">
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+                    <div class="p-6 border-b border-slate-100 flex justify-between items-center">
+                        <div>
+                            <h2 class="font-bold text-slate-900">Comparación Histórica Mensual</h2>
+                            <p class="text-xs text-slate-400">Historial financiero organizado sin hojas de cálculo</p>
+                        </div>
+                        <span class="text-xs text-slate-500 font-medium">Filtro: Últimos 3 meses</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm text-slate-600">
+                            <thead class="bg-slate-50 text-xs text-slate-400 font-bold uppercase border-b border-slate-100">
+                                <tr>
+                                    <th class="p-4">Mes</th>
+                                    <th class="p-4">Ingresos Totales</th>
+                                    <th class="p-4">Gastos Totales</th>
+                                    <th class="p-4">Margen Comercial</th>
+                                    <th class="p-4">Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr>
+                                    <td class="p-4 font-bold text-slate-900">Junio (Actual)</td>
+                                    <td class="p-4 text-emerald-600 font-semibold">S/. 5,240</td>
+                                    <td class="p-4">S/. 1,890</td>
+                                    <td class="p-4 font-medium">63.9%</td>
+                                    <td class="p-4"><span class="bg-emerald-50 text-emerald-700 text-[10px] font-bold px-2 py-0.5 rounded-full">Excelente</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-slate-900">Mayo</td>
+                                    <td class="p-4 text-emerald-600 font-semibold">S/. 4,800</td>
+                                    <td class="p-4">S/. 2,100</td>
+                                    <td class="p-4 font-medium">56.2%</td>
+                                    <td class="p-4"><span class="bg-emerald-50 text-emerald-700 text-[10px] font-bold px-2 py-0.5 rounded-full">Estable</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-slate-900">Abril</td>
+                                    <td class="p-4 text-emerald-600 font-semibold">S/. 3,900</td>
+                                    <td class="p-4">S/. 1,750</td>
+                                    <td class="p-4 font-medium">55.1%</td>
+                                    <td class="p-4"><span class="bg-amber-50 text-amber-700 text-[10px] font-bold px-2 py-0.5 rounded-full">Alerta de Caída</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+                    <div>
+                        <h2 class="font-bold text-slate-900">Últimos movimientos desde WhatsApp</h2>
+                        <p class="text-xs text-slate-400">Flujo continuo transaccional procesado por el chatbot</p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl text-xs">
+                            <div class="flex items-center gap-3">
+                                <span class="p-2 bg-emerald-100 rounded-lg">💬</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">"Venta polo de algodón S/. 45"</p>
+                                    <p class="text-[10px] text-slate-400">Hoy • 4:12 PM</p>
+                                </div>
+                            </div>
+                            <span class="font-bold text-emerald-600">+ S/. 45.00</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-slate-50 rounded-xl text-xs">
+                            <div class="flex items-center gap-3">
+                                <span class="p-2 bg-rose-100 rounded-lg">💬</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">"Gasto transporte insumos S/. 20"</p>
+                                    <p class="text-[10px] text-slate-400">Hoy • 11:30 AM</p>
+                                </div>
+                            </div>
+                            <span class="font-bold text-rose-600">- S/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                
+                <div class="bg-slate-900 text-white rounded-2xl p-6 border border-slate-800 shadow-xl space-y-4 relative overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-emerald-500/10 rounded-full blur-2xl"></div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl">🧠</span>
+                        <h2 class="font-bold tracking-tight">Recomendaciones e IA Comercial</h2>
+                    </div>
+                    
+                    <div class="p-3.5 bg-slate-800/80 border border-slate-700/60 rounded-xl space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-[10px] font-bold text-amber-400 uppercase tracking-wider">⚠️ Alerta Temprana</span>
+                            <span class="text-[10px] text-slate-400">Hace 2 días</span>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            "Tus ventas han disminuido 18% respecto a la semana pasada. Considera contactar a tus clientes frecuentes o lanzar una promoción para aumentar el flujo de ventas."
+                        </p>
+                    </div>
+
+                    <div class="p-3.5 bg-emerald-950/40 border border-emerald-800/40 rounded-xl space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-[10px] font-bold text-emerald-400 uppercase tracking-wider">🎉 Buen Desempeño</span>
+                            <span class="text-[10px] text-slate-400">Ayer</span>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            "¡Excelente trabajo! Ayer tus ventas crecieron 25% respecto al promedio semanal. Sigue impulsando los productos con mayor rotación."
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-2xl p-6 border border-indigo-100 space-y-2">
+                    <div class="flex items-center gap-2 text-indigo-900 font-bold text-sm">
+                        <span>🌱</span>
+                        <h3>Acompañamiento del Día</h3>
+                    </div>
+                    <p class="text-xs text-indigo-700 italic leading-relaxed">
+                        "Gerson, emprender es un camino de valientes. Aunque esta semana veas caídas de flujo, el orden que estás construyendo hoy salvará tu rentabilidad de mañana. ¡No estás solo!"
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+                    <div>
+                        <h2 class="font-bold text-slate-900 text-sm">Tus Módulos de Educación</h2>
+                        <p class="text-xs text-slate-400">Personalizados para el sector Ropa/Moda</p>
+                    </div>
+                    <div class="space-y-2.5 text-xs">
+                        <div class="p-3 border border-slate-100 rounded-xl flex justify-between items-center bg-slate-50/50">
+                            <div>
+                                <p class="font-bold text-slate-800">Módulo 1: Gestión de Stock y Estacionalidad</p>
+                                <p class="text-[10px] text-emerald-600 font-medium">Completado (Mini cuestionario aprobado) ✓</p>
+                            </div>
+                            <span class="text-emerald-600">🟢</span>
+                        </div>
+                        <div class="p-3 border border-slate-100 rounded-xl flex justify-between items-center">
+                            <div>
+                                <p class="font-bold text-slate-800">Módulo 2: Fijación de precios y margen textil</p>
+                                <p class="text-[10px] text-slate-400">Disponible • Video corto de 3 min</p>
+                            </div>
+                            <span class="text-slate-300">▶️</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-slate-100 py-6 text-center text-slate-400 text-xs">
+        <p>EMPRENDI Dashboard © 2026 • Sincronizado vía Meta WhatsApp Business API</p>
+    </footer>
+
+</body>
+</html>
