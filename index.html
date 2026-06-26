@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMPRENDI - Gestiona tu negocio desde WhatsApp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .whatsapp-gradient {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 rounded-xl whatsapp-gradient flex items-center justify-center shadow-md shadow-emerald-200 overflow-hidden p-1.5">
+                    <img src="logo_emprendi.png" alt="Logo EMPRENDI" class="w-full h-full object-contain">
+                </div>
+                <span class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-slate-900 to-emerald-700 bg-clip-text text-transparent">EMPRENDI</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#beneficios" class="hover:text-emerald-600 transition-colors">Beneficios</a>
+                <a href="#como-funciona" class="hover:text-emerald-600 transition-colors">¿Cómo funciona?</a>
+                <a href="#segmentos" class="hover:text-emerald-600 transition-colors">Para quién es</a>
+                <a href="#precios" class="hover:text-emerald-600 transition-colors">Planes</a>
+                <a href="login_dashboard.html" class="text-emerald-600 font-semibold hover:text-emerald-700 transition-colors flex items-center gap-1">
+                    Mi Dashboard 📊
+                </a>
+            </nav>
+            <div>
+                <a href="#registro" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white whatsapp-gradient hover:opacity-95 shadow-sm transition-all hover:scale-[1.02]">
+                    Comenzar Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="pt-32 pb-20 overflow-hidden bg-gradient-to-b from-emerald-50/50 via-white to-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-100 text-emerald-700 text-xs font-semibold uppercase tracking-wider">
+                        ⚡ El aliado de tu MYPE impulsado por IA
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight line-[1.15]">
+                        Gestiona tu negocio desde <span class="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent">WhatsApp</span> y vende más
+                    </h1>
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 font-medium">
+                        Registra tus ingresos y gastos mediante un simple chat. Sin hojas de cálculo, sin conocimientos contables. Tu dashboard e inteligencia comercial en tiempo real.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#registro" class="inline-flex items-center justify-center px-8 py-4 rounded-xl text-base font-bold text-white whatsapp-gradient shadow-lg shadow-emerald-200 hover:shadow-xl transition-all hover:scale-[1.01]">
+                            Probar 1 Mes Gratis Premium
+                        </a>
+                        <a href="#como-funciona" class="inline-flex items-center justify-center px-8 py-4 rounded-xl text-base font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all">
+                            Ver cómo funciona
+                        </a>
+                    </div>
+                    
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-200/60 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-bold text-slate-900">0</p>
+                            <p class="text-xs text-slate-500">Hojas de cálculo requeridas</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-slate-900">100%</p>
+                            <p class="text-xs text-slate-500">En tiempo real por WhatsApp</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-slate-900">IA</p>
+                            <p class="text-xs text-slate-500">Recomendaciones de venta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative">
+                    <div class="absolute -inset-4 bg-gradient-to-tr from-emerald-400 to-teal-300 rounded-3xl opacity-20 blur-2xl"></div>
+                    
+                    <div class="relative mx-auto max-w-[310px] bg-slate-900 p-3 rounded-[40px] shadow-2xl border border-slate-800">
+                        <div class="bg-[#efeae2] rounded-[32px] overflow-hidden flex flex-col min-h-[480px] max-h-[480px]">
+                            
+                            <div class="bg-[#008069] text-white p-3 flex items-center gap-2">
+                                <div class="w-8 h-8 rounded-full bg-emerald-700 flex items-center justify-center border border-emerald-600/30 overflow-hidden p-1">
+                                    <img src="logo_emprendi.png" alt="Logo EMPRENDI" class="w-full h-full object-contain rounded-full">
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold leading-none">EMPRENDI Asistente</p>
+                                    <p class="text-[10px] text-emerald-200 mt-0.5">🟢 En línea • Con IA</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex-1 p-3 overflow-y-auto space-y-3 text-[11px] leading-snug">
+                                <div class="flex justify-end">
+                                    <div class="bg-[#d9fdd3] text-slate-800 p-2 rounded-lg rounded-tr-none max-w-[85%] shadow-sm">
+                                        Venta polo de algodón S/. 45
+                                    </div>
+                                </div>
+                                <div class="flex justify-start">
+                                    <div class="bg-white text-slate-800 p-2 rounded-lg rounded-tl-none max-w-[85%] shadow-sm border border-slate-100">
+                                        ✅ Ingreso registrado: <strong>Polo de algodón (S/. 45)</strong>. Tu total de ventas de hoy asciende a S/. 320.
+                                    </div>
+                                </div>
+                                <div class="flex justify-start">
+                                    <div class="bg-amber-50 text-slate-800 p-2 rounded-lg rounded-tl-none max-w-[90%] shadow-sm border border-amber-200">
+                                        💡 <strong>Alerta de Desempeño:</strong><br>
+                                        "Tus ventas han disminuido 18% respecto a la semana pasada. Considera contactar a tus clientes frecuentes o lanzar una promoción."
+                                    </div>
+                                </div>
+                                <div class="flex justify-end">
+                                    <div class="bg-[#d9fdd3] text-slate-800 p-2 rounded-lg rounded-tr-none max-w-[85%] shadow-sm">
+                                        Gasto transporte insumos S/. 20
+                                    </div>
+                                </div>
+                                <div class="flex justify-start">
+                                    <div class="bg-white text-slate-800 p-2 rounded-lg rounded-tl-none max-w-[85%] shadow-sm border border-slate-100">
+                                        📉 Gasto registrado con éxito. Balance del día actualizado.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-slate-100 p-2 flex items-center gap-2 border-t border-slate-200">
+                                <div class="flex-1 bg-white rounded-full px-3 py-1 text-[10px] text-slate-400">Escribe un ingreso o gasto...</div>
+                                <div class="w-6 h-6 rounded-full bg-[#00a884] flex items-center justify-center text-white text-xs">➤</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="absolute -bottom-6 -left-6 glass-card p-4 rounded-2xl shadow-xl border border-slate-100 max-w-[200px] hidden sm:block">
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                            <span class="text-[11px] font-bold text-slate-500 uppercase">Dashboard MYPE</span>
+                        </div>
+                        <p class="text-lg font-extrabold text-slate-900">S/. 4,250</p>
+                        <p class="text-[10px] text-emerald-600 font-medium">↑ +25% esta semana</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    Todo lo que necesitas para controlar tu dinero y crecer
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    Diseñado exclusivamente para emprendedores que no tienen tiempo de llenar tablas complejas de Excel.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-xl hover:border-emerald-100 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">
+                        💬
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Registro por Chat</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Envía un mensaje de texto o audio cada vez que vendas o gastes algo. Nuestro bot procesa todo al instante.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-xl hover:border-emerald-100 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">
+                        📊
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Dashboard en Vivo</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Visualiza tus métricas financieras actualizadas automáticamente en una plataforma web limpia y clara.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-xl hover:border-emerald-100 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">
+                        🧠
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Recomendaciones con IA</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Recibe consejos comerciales a la medida de tu rubro para incentivar la rotación de tus productos más vendidos.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-xl hover:border-emerald-100 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">
+                        🚨
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Alertas Tempranas</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Te avisamos de inmediato si detectamos caídas de ventas semanales para que puedas reaccionar rápido con promociones.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-xl hover:border-emerald-100 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">
+                        🌱
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Acompañamiento Emocional</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Emprender puede ser solitario. Recibe mensajes motivacionales diarios y soporte enfocado en potenciar tu resiliencia.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-xl hover:border-emerald-100 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">
+                        🎓
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Cápsulas de Educación</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Aprende finanzas prácticas con micro-módulos de estudio directo en WhatsApp con trivias y videos interactivos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="segmentos" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-emerald-600 font-bold text-sm tracking-wide uppercase">¿Para quién es EMPRENDI?</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Perfecto para microempresas y negocios locales</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 text-center">
+                    <div class="text-4xl mb-4">👗</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Emprendedoras de Ropa</h3>
+                    <p class="text-slate-600 text-sm">Controla la rotación de tus prendas, colecciones de temporada y margen de ganancia real por cada venta sin enredos.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 text-center">
+                    <div class="text-4xl mb-4">🏪</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Bodegas y Minimarkets</h3>
+                    <p class="text-slate-600 text-sm">Registra las compras de insumos del día a día directamente al salir del mayorista de manera ágil.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 text-center">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Otras MYPES</h3>
+                    <p class="text-slate-600 text-sm">Cualquier tipo de negocio de servicios o productos que busque formalizar su historial y obtener microcréditos futuros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="precios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-extrabold text-slate-900">Planes transparentes para cada etapa</h2>
+                <p class="text-slate-600 mt-2">Empieza gratis y escala a medida que crece tu facturación.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200/80 relative flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900">Plan Básico</h3>
+                        <p class="text-slate-500 text-sm mt-1">Esencial para iniciar el orden financiero.</p>
+                        <div class="mt-4 mb-6">
+                            <span class="text-4xl font-black text-slate-900">S/. 0</span>
+                            <span class="text-slate-500 text-sm"> / Gratis por siempre</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-600 border-t border-slate-200 pt-6">
+                            <li class="flex items-center gap-2">🟢 Registro básico de ingresos/gastos</li>
+                            <li class="flex items-center gap-2">🟢 KPIs financieros básicos</li>
+                            <li class="flex items-center gap-2">🟢 Mapeo diario y semanal</li>
+                            <li class="flex items-center gap-2">🟢 Educación financiera predeterminada</li>
+                        </ul>
+                    </div>
+                    <a href="#registro" class="mt-8 w-full inline-flex items-center justify-center py-3 px-4 rounded-xl font-semibold bg-slate-200 text-slate-800 hover:bg-slate-300 transition-colors">
+                        Empezar Gratis
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-3xl p-8 border-2 border-emerald-500 relative flex flex-col justify-between shadow-xl shadow-emerald-50">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-emerald-500 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full">
+                        🔥 RECOMENDADO - 1 MES GRATIS
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900">Plan Premium</h3>
+                        <p class="text-emerald-600 text-sm font-medium mt-1">Control avanzado con Inteligencia Artificial.</p>
+                        <div class="mt-4 mb-6">
+                            <span class="text-4xl font-black text-slate-900">S/. 29</span>
+                            <span class="text-slate-500 text-sm"> / al mes</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-600 border-t border-slate-200 pt-6">
+                            <li class="flex items-center gap-2">⭐ Todo lo del Plan Básico</li>
+                            <li class="flex items-center gap-2">⭐ KPIs Avanzados en tiempo real</li>
+                            <li class="flex items-center gap-2">⭐ Proyección de flujo de caja (Previsión de ventas)</li>
+                            <li class="flex items-center gap-2">⭐ Comparación histórica mensual completa</li>
+                            <li class="flex items-center gap-2">⭐ Exportación de reportes profesionales</li>
+                            <li class="flex items-center gap-2">⭐ Recomendaciones personalizadas según tu rubro</li>
+                            <li class="flex items-center gap-2">⭐ Educación financiera extendida y adaptada</li>
+                        </ul>
+                    </div>
+                    <a href="#registro" class="mt-8 w-full inline-flex items-center justify-center py-3 px-4 rounded-xl font-bold text-white whatsapp-gradient hover:opacity-95 shadow-md transition-all shadow-md">
+                        Probar Gratis de Inmediato
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center bg-emerald-50 max-w-2xl mx-auto p-4 rounded-xl border border-emerald-100">
+                <p class="text-xs text-emerald-800 font-medium">
+                    🏢 <strong>¿Eres una Institución Financiera o Caja Municipal?</strong> Ofrecemos planes <strong>B2B</strong> especiales para licenciamiento de programas de apoyo a emprendedores y scoring de microcréditos. <a href="mailto:soporte@emprendi.com" class="underline font-bold">Contáctanos</a>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="registro" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-8 relative z-10">
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Comienza a potenciar tu emprendimiento hoy mismo</h2>
+            <p class="text-slate-400 max-w-xl mx-auto">Únete a cientos de bodegas, tiendas de moda y negocios peruanos que ya digitalizaron sus finanzas por WhatsApp.</p>
+            
+            <form onsubmit="event.preventDefault(); alert('¡Gracias por registrarte! Te enviaremos el enlace del asistente de WhatsApp de EMPRENDI de inmediato.');" class="max-w-md mx-auto bg-slate-800 p-6 rounded-2xl border border-slate-700/60 space-y-4 shadow-xl">
+                <div class="text-left">
+                    <label class="text-xs font-semibold text-slate-400 block mb-1">Nombre Completo</label>
+                    <input type="text" required placeholder="Gerson..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
+                </div>
+                <div class="text-left">
+                    <label class="text-xs font-semibold text-slate-400 block mb-1">Número de WhatsApp</label>
+                    <input type="tel" required placeholder="+51 987 654 321" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
+                </div>
+                <div class="text-left">
+                    <label class="text-xs font-semibold text-slate-400 block mb-1">Tipo de Negocio</label>
+                    <select class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-slate-300 focus:outline-none focus:border-emerald-500">
+                        <option>Emprendimiento de ropa / Moda</option>
+                        <option>Bodega / Minimarket</option>
+                        <option>Otro comercio / MYPE</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full mt-2 py-3 px-4 rounded-xl font-bold text-white whatsapp-gradient hover:opacity-95 shadow-lg transition-all">
+                    Registrarme y Conectar Asistente
+                </button>
+            </form>
+        </div>
+        <div class="absolute top-0 left-0 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl"></div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 text-xs py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-2">
+                <span class="text-white font-bold tracking-tight text-sm">EMPRENDI © 2026</span>
+                <span class="text-slate-700">|</span>
+                <span>Potenciado con Meta WhatsApp Business API e IA</span>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-white transition-colors">Términos de Servicio</a>
+                <a href="#" class="hover:text-white transition-colors">Privacidad de Datos</a>
+                <a href="#" class="hover:text-white transition-colors">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
